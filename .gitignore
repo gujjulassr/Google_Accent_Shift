@@ -1,0 +1,27 @@
+DUMMY*
+
+__pycache__
+.ipynb_checkpoints
+.*.swp
+
+build
+*.c
+monotonic_align/monotonic_align
+
+.vscode
+.DS_Store
+
+logs
+test
+datasets
+Data
+LOgs
+gujarati_manipuri_sid_2.wav
+
+# WAV files
+*.wav
+
+
+
+# All folders with multi_accent prefix
+multi_accent*
